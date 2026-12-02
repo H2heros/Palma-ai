@@ -7,6 +7,7 @@ on:
   push:
     branches:
       - main
+      - palma-ai
 
 permissions:
   contents: read
